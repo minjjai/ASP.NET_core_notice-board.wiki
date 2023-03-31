@@ -38,5 +38,6 @@ validation 검사, 카테고리, 에디터, dropzoneJS 기능 구현
 <img width="642" alt="화면 캡처 2023-03-31 164410" src="https://user-images.githubusercontent.com/113871969/229059700-06a30472-327e-47a0-926f-7bce7dc9a067.png">
 
 ![웹 캡처_31-3-2023_164445_localhost](https://user-images.githubusercontent.com/113871969/229060019-290c25e7-5ea8-45fa-8b62-1d33bb56412b.jpeg)
+
 댓글, 에디터와 드롭존으로 추가된 파일 삭제
 
