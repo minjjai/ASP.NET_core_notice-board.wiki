@@ -1,6 +1,12 @@
 ## 민재게시판 메인
 ![웹 캡처_31-3-2023_16234_localhost](https://user-images.githubusercontent.com/113871969/229057784-aa369e63-5f53-4880-8d66-ba3df273d237.jpeg)
-페이지네이션, 카테고리별 검색, 단어 검색기능, 조회수, 시간순 조회 구현
+
+
+## 카테고리별, 단어 검색기능과 조회수, 시간순 조회
+![웹 캡처_31-3-2023_163741_localhost](https://user-images.githubusercontent.com/113871969/229062035-c797a75e-93ef-4341-bc36-11fd93cc3941.jpeg)
+
+
+## 페이지네이션
 ![웹 캡처_31-3-2023_164527_localhost](https://user-images.githubusercontent.com/113871969/229060192-c9aa489d-e130-4566-b496-d98c6eac7306.jpeg)
 next버튼 클릭시 화면
 
