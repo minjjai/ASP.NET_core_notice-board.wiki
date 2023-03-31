@@ -22,11 +22,14 @@ validation 검사, 카테고리, 에디터, dropzoneJS 기능 구현
 
 ## 게시글 선택삭제
 <img width="788" alt="화면 캡처 2023-03-31 164209" src="https://user-images.githubusercontent.com/113871969/229059480-dc6e865c-13b8-4f7a-83b2-7302d063eae3.png">
-![웹 캡처_31-3-2023_163741_localhost](https://user-images.githubusercontent.com/113871969/229059602-990619c4-9252-46d8-8c65-f8940658b5f1.jpeg)
+
+![웹 캡처_31-3-2023_163741_localhost](https://user-images.githubusercontent.com/113871969/229061221-1b211de6-fdfa-4ed0-b06b-4f00347bb5d1.jpeg)
+
 
 
 ## 게시글 삭제
 <img width="642" alt="화면 캡처 2023-03-31 164410" src="https://user-images.githubusercontent.com/113871969/229059700-06a30472-327e-47a0-926f-7bce7dc9a067.png">
+
 ![웹 캡처_31-3-2023_164445_localhost](https://user-images.githubusercontent.com/113871969/229060019-290c25e7-5ea8-45fa-8b62-1d33bb56412b.jpeg)
 댓글, 에디터와 드롭존으로 추가된 파일 삭제
 
