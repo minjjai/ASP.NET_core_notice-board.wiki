@@ -1,7 +1,8 @@
 ## 민재게시판 메인
 ![웹 캡처_31-3-2023_16234_localhost](https://user-images.githubusercontent.com/113871969/229057784-aa369e63-5f53-4880-8d66-ba3df273d237.jpeg)
-카테고리별, 단어 검색기능과 조회수, 시간순 조회 구현
-
+페이지네이션, 카테고리별 검색, 단어 검색기능, 조회수, 시간순 조회 구현
+![웹 캡처_31-3-2023_164527_localhost](https://user-images.githubusercontent.com/113871969/229060192-c9aa489d-e130-4566-b496-d98c6eac7306.jpeg)
+next버튼 클릭시 화면
 
 ## 게시글 상세조회, 댓글기능
 ![웹 캡처_31-3-2023_163651_localhost](https://user-images.githubusercontent.com/113871969/229059285-49c227c7-6a20-4976-a9d4-97a2b5c6e5bc.jpeg)
@@ -33,7 +34,3 @@ validation 검사, 카테고리, 에디터, dropzoneJS 기능 구현
 ![웹 캡처_31-3-2023_164445_localhost](https://user-images.githubusercontent.com/113871969/229060019-290c25e7-5ea8-45fa-8b62-1d33bb56412b.jpeg)
 댓글, 에디터와 드롭존으로 추가된 파일 삭제
 
-
-## 페이지네이션
-![웹 캡처_31-3-2023_164527_localhost](https://user-images.githubusercontent.com/113871969/229060192-c9aa489d-e130-4566-b496-d98c6eac7306.jpeg)
-next버튼 클릭시 화면
