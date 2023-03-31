@@ -2,7 +2,7 @@
 ![웹 캡처_31-3-2023_16234_localhost](https://user-images.githubusercontent.com/113871969/229057784-aa369e63-5f53-4880-8d66-ba3df273d237.jpeg)
 
 
-## 검색, 카테고리 검색기능 & 조회수, 시간순 조회
+## 검색, 카테고리 검색 & 조회수, 시간순 조회
 ![웹 캡처_31-3-2023_163741_localhost](https://user-images.githubusercontent.com/113871969/229062035-c797a75e-93ef-4341-bc36-11fd93cc3941.jpeg)
 
 
